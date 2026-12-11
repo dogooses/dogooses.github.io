@@ -1,4 +1,3 @@
-// 由 data/site.json 自动生成，请勿手改。修改后运行：python3 scripts/build_data.py
 window.SITE_DATA = {
   "_说明": "本文件是站点唯一需要维护的清单：studio 为工作室信息，apps 为应用列表。页面 index.html 通过同目录的 site.js 读取（site.js 由本文件自动生成，请勿手改 site.js）。",
   "schemaVersion": 1,
@@ -168,7 +167,8 @@ window.SITE_DATA = {
       "bundleId": "xrg.com.zt",
       "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/2f/77/312f7749-f3fd-b696-baa3-f6ab0f6824e8/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
       "appStoreUrl": "https://apps.apple.com/cn/app/cad%E5%BF%AB%E9%80%9F%E7%9C%8B%E5%9B%BE-cad%E7%9C%8B%E5%9B%BE%E7%8E%8B-%E7%9C%8B%E5%9B%BE%E7%BA%B8%E8%BD%AF%E4%BB%B6-%E6%89%8B%E6%9C%BAcad%E5%BF%AB%E9%80%9F%E7%9C%8B%E5%9B%BE/id6841899818?uo=4",
-      "order": 3
+      "order": 3,
+      "siteUrl": "zt/"
     },
     {
       "id": "xiangji",
@@ -195,9 +195,10 @@ window.SITE_DATA = {
       },
       "appleId": "6830599898",
       "bundleId": "xrg.dian.xiangji",
-      "iconUrl": "",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/a6/45/9ca645f7-d6f4-5772-7cb6-3d0eabd71403/AppIcon76x76@2x_U007eipad.png/512x512bb.png",
       "appStoreUrl": "https://apps.apple.com/cn/app/id6830599898",
-      "order": 4
+      "order": 4,
+      "siteUrl": "xiangji/"
     }
   ]
 };

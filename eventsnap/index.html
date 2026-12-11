@@ -28,17 +28,19 @@ p{color:var(--muted)} a{color:var(--accent)}
 @media (max-width:640px){
   .shot-grid{grid-template-columns:1fr;max-width:280px;margin:0 auto}
 }
+.app-store-link{color:inherit;text-decoration:none;cursor:pointer;display:block}
+h1 .app-store-link{display:inline}
 </style>
 </head>
 <body>
 <main>
 
 <div class="app-hero">
-  <div class="app-icon">
+  <a class="app-icon app-store-link" href="https://apps.apple.com/cn/app/id6845512444" target="_blank" rel="noopener" aria-label="EventSnap on the App Store">
     <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/57/23/34572348-be50-aef1-f166-92459a081bc4/AppIcon-1x_U007epad-0-1-0-85-220-0.png/512x512bb.png" alt="EventSnap icon" referrerpolicy="no-referrer"/>
-  </div>
+  </a>
   <div class="app-hero__body">
-    <h1>EventSnap</h1>
+    <h1><a class="app-store-link" href="https://apps.apple.com/cn/app/id6845512444" target="_blank" rel="noopener">EventSnap</a></h1>
     <p class="meta">On-device poster → calendar · Version 1.0 · Updated December 10, 2026</p>
   </div>
 </div>

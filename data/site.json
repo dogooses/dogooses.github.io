@@ -16,7 +16,7 @@
     "intro": {
       "zh-Hans": "这里是开发者主页的框架示例。工作室名称、口号和简介都在数据文件里，确认后替换即可。"
     },
-    "contactEmail": "",
+    "contactEmail": "dogooses@126.com",
     "_联系邮箱说明": "这一个邮箱同时是开发者邮箱、App Store Connect 账号邮箱、页面联系人邮箱和 GitHub 账号邮箱。须经用户确认后再填写；留空时页面显示占位文字。也可写在本地凭据 config/asc.credentials.json 的 accountEmail，同步时复制到这里。",
     "appStoreDeveloperUrl": ""
   },

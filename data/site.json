@@ -84,7 +84,10 @@
     {
       "id": "snap",
       "isExample": false,
-      "platforms": [],
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ],
       "ascLocales": [
         "en-US"
       ],
@@ -110,7 +113,11 @@
     {
       "id": "transfer",
       "isExample": false,
-      "platforms": [],
+      "platforms": [
+        "iPhone",
+        "iPad",
+        "Mac"
+      ],
       "ascLocales": [
         "zh-Hans"
       ],
@@ -136,7 +143,11 @@
     {
       "id": "zt",
       "isExample": false,
-      "platforms": [],
+      "platforms": [
+        "iPhone",
+        "iPad",
+        "Mac"
+      ],
       "ascLocales": [
         "zh-Hans"
       ],
@@ -161,7 +172,11 @@
     {
       "id": "xiangji",
       "isExample": false,
-      "platforms": [],
+      "platforms": [
+        "iPhone",
+        "iPad",
+        "Mac"
+      ],
       "ascLocales": [
         "zh-Hans"
       ],

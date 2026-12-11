@@ -85,7 +85,10 @@ window.SITE_DATA = {
     {
       "id": "snap",
       "isExample": false,
-      "platforms": [],
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ],
       "ascLocales": [
         "en-US"
       ],
@@ -111,7 +114,11 @@ window.SITE_DATA = {
     {
       "id": "transfer",
       "isExample": false,
-      "platforms": [],
+      "platforms": [
+        "iPhone",
+        "iPad",
+        "Mac"
+      ],
       "ascLocales": [
         "zh-Hans"
       ],
@@ -137,7 +144,11 @@ window.SITE_DATA = {
     {
       "id": "zt",
       "isExample": false,
-      "platforms": [],
+      "platforms": [
+        "iPhone",
+        "iPad",
+        "Mac"
+      ],
       "ascLocales": [
         "zh-Hans"
       ],
@@ -162,7 +173,11 @@ window.SITE_DATA = {
     {
       "id": "xiangji",
       "isExample": false,
-      "platforms": [],
+      "platforms": [
+        "iPhone",
+        "iPad",
+        "Mac"
+      ],
       "ascLocales": [
         "zh-Hans"
       ],

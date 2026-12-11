@@ -13,31 +13,14 @@ h1{font-size:28px;margin:0 0 8px} h2{font-size:18px;margin:28px 0 10px}
 p,li{color:var(--muted)} a{color:var(--accent)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
 .meta{font-size:13px;color:var(--muted)}
-.top-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 28px;padding:6px;background:rgba(18,26,47,.85);border:1px solid var(--line);border-radius:999px;width:fit-content;max-width:100%}
-.top-tabs a{display:inline-flex;align-items:center;justify-content:center;padding:8px 16px;border-radius:999px;font-size:14px;font-weight:500;color:var(--muted);text-decoration:none;transition:background .15s,color .15s}
-.top-tabs a:hover{color:var(--text);background:rgba(255,255,255,.04)}
-.top-tabs a.is-current{color:#fff;background:var(--accent);box-shadow:0 6px 18px rgba(129,140,248,.28)}
-.app-hero{display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap}
-.app-icon{width:96px;height:96px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#0a0f1c;flex:0 0 auto}
-.app-icon img{width:100%;height:100%;display:block;object-fit:cover}
-.app-hero__body{flex:1 1 240px;min-width:0}
-.shot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px}
-.shot-grid img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line);background:#0a0f1c}
-@media (max-width:640px){
-  .top-tabs{border-radius:16px}
-  .shot-grid{grid-template-columns:1fr;max-width:280px}
-}
+
+.back-link{margin-top:32px;font-size:14px}
+.back-link a{text-decoration:none}
 
 </style>
 </head>
 <body>
 <main>
-<nav class="top-tabs" aria-label="EventSnap 页面">
-  <a href="index.html" class="">应用概览</a>
-  <a href="privacy.html" class="">隐私</a>
-  <a href="support.html" class="is-current" aria-current="page">支持</a>
-</nav>
-
 <h1>Technical Support</h1>
 <p class="meta">EventSnap · Version 1.0 · Updated December 10, 2026</p>
 <div class="card">
@@ -54,6 +37,8 @@ p,li{color:var(--muted)} a{color:var(--accent)}
 </ul>
 </div>
 <p>See also our <a href="privacy.html">Privacy Policy</a>.</p>
+
+<p class="back-link"><a href="index.html">← EventSnap</a></p>
 
 </main>
 </body>

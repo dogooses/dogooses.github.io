@@ -3,40 +3,35 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>EventSnap · 应用概览</title>
+<title>EventSnap</title>
 <style>
-:root { color-scheme: dark; --bg:#0b1020; --card:#121a2f; --text:#e8eefc; --muted:#9aa6c3; --line:#24304d; --accent:#818cf8; --accent-soft:rgba(129,140,248,.16); }
+:root { color-scheme: dark; --bg:#0b1020; --card:#121a2f; --text:#e8eefc; --muted:#9aa6c3; --line:#24304d; --accent:#818cf8; }
 *{box-sizing:border-box}
 body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
-main{max-width:840px;margin:0 auto;padding:24px 20px 64px}
-h1{font-size:28px;margin:0 0 8px} h2{font-size:18px;margin:28px 0 10px}
-p,li{color:var(--muted)} a{color:var(--accent)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
-.meta{font-size:13px;color:var(--muted)}
-.top-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 28px;padding:6px;background:rgba(18,26,47,.85);border:1px solid var(--line);border-radius:999px;width:fit-content;max-width:100%}
-.top-tabs a{display:inline-flex;align-items:center;justify-content:center;padding:8px 16px;border-radius:999px;font-size:14px;font-weight:500;color:var(--muted);text-decoration:none;transition:background .15s,color .15s}
-.top-tabs a:hover{color:var(--text);background:rgba(255,255,255,.04)}
-.top-tabs a.is-current{color:#fff;background:var(--accent);box-shadow:0 6px 18px rgba(129,140,248,.28)}
-.app-hero{display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap}
+main{max-width:840px;margin:0 auto;padding:40px 20px 56px}
+h1{font-size:28px;margin:0 0 6px}
+p{color:var(--muted)} a{color:var(--accent)}
+.meta{font-size:13px;color:var(--muted);margin:0}
+.app-hero{display:flex;gap:18px;align-items:center;margin-bottom:28px}
 .app-icon{width:96px;height:96px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#0a0f1c;flex:0 0 auto}
 .app-icon img{width:100%;height:100%;display:block;object-fit:cover}
-.app-hero__body{flex:1 1 240px;min-width:0}
-.shot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px}
+.shot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .shot-grid img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line);background:#0a0f1c}
+.app-desc{margin:28px 0 0;font-size:16px}
+.app-footer{margin-top:56px;padding-top:28px;border-top:1px solid var(--line);text-align:center}
+.app-footer h2{font-size:16px;margin:0 0 8px}
+.app-footer p{margin:4px 0}
+.footer-links{margin-top:18px !important;font-size:14px}
+.footer-links a{text-decoration:none}
+.footer-links a:hover{text-decoration:underline}
+.footer-links .sep{color:var(--muted);margin:0 10px}
 @media (max-width:640px){
-  .top-tabs{border-radius:16px}
-  .shot-grid{grid-template-columns:1fr;max-width:280px}
+  .shot-grid{grid-template-columns:1fr;max-width:280px;margin:0 auto}
 }
-
 </style>
 </head>
 <body>
 <main>
-<nav class="top-tabs" aria-label="EventSnap 页面">
-  <a href="index.html" class="is-current" aria-current="page">应用概览</a>
-  <a href="privacy.html" class="">隐私</a>
-  <a href="support.html" class="">支持</a>
-</nav>
 
 <div class="app-hero">
   <div class="app-icon">
@@ -45,19 +40,23 @@ p,li{color:var(--muted)} a{color:var(--accent)}
   <div class="app-hero__body">
     <h1>EventSnap</h1>
     <p class="meta">On-device poster → calendar · Version 1.0 · Updated December 10, 2026</p>
-    <div class="card">
-      <p>Snap a flyer, ticket, school notice, or chat screenshot. EventSnap reads the text on your iPhone, lets you preview the details, then adds events to Calendar—no account.</p>
-    </div>
-    <p>Contact: <a href="mailto:dogooses@126.com">dogooses@126.com</a></p>
   </div>
 </div>
 
-<h2>应用截图</h2>
 <div class="shot-grid">
   <img src="https://is1-ssl.mzstatic.com/image/thumb/sqAB2h0Pg8julpGBtqAodw/1179x2556bb.png" alt="EventSnap 截图 1" loading="lazy" referrerpolicy="no-referrer"/>
   <img src="https://is1-ssl.mzstatic.com/image/thumb/1-Bkc0MSr6WFo1-GwjUoOA/1179x2556bb.png" alt="EventSnap 截图 2" loading="lazy" referrerpolicy="no-referrer"/>
   <img src="https://is1-ssl.mzstatic.com/image/thumb/3EpbO7Y359Pdre2PY042FQ/1179x2556bb.png" alt="EventSnap 截图 3" loading="lazy" referrerpolicy="no-referrer"/>
 </div>
+
+<p class="app-desc">Snap a flyer, ticket, school notice, or chat screenshot. EventSnap reads the text on your iPhone, lets you preview the details, then adds events to Calendar—no account.</p>
+
+<footer class="app-footer">
+  <h2>联系我们</h2>
+  <p>如有问题、反馈或需要帮助，请联系：</p>
+  <p><a href="mailto:dogooses@126.com">dogooses@126.com</a></p>
+  <p class="footer-links"><a href="privacy.html">隐私</a><span class="sep">·</span><a href="support.html">支持</a></p>
+</footer>
 
 </main>
 </body>

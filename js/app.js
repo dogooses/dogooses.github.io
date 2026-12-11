@@ -86,11 +86,12 @@
       fallback();
     }
 
-    // 查看详情 → 该应用的 App Store 页面
+    // 查看详情：有站内页优先进站内页，否则打开 App Store
     var link = node.querySelector("[data-card-link]");
     link.textContent = ui("cardCta") || "查看详情";
-    if (app.appStoreUrl) {
-      link.href = app.appStoreUrl;
+    var detailUrl = (app.siteUrl || "").trim() || (app.appStoreUrl || "").trim();
+    if (detailUrl) {
+      link.href = detailUrl;
       if (app.isExample) link.title = "示例链接（占位）";
     } else {
       link.removeAttribute("href");

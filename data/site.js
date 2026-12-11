@@ -103,9 +103,10 @@ window.SITE_DATA = {
       },
       "appleId": "6845512444",
       "bundleId": "xia.event.snap",
-      "iconUrl": "",
+      "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/57/23/34572348-be50-aef1-f166-92459a081bc4/AppIcon-1x_U007epad-0-1-0-85-220-0.png/512x512bb.png",
       "appStoreUrl": "https://apps.apple.com/cn/app/id6845512444",
-      "order": 1
+      "order": 1,
+      "siteUrl": "eventsnap/"
     },
     {
       "id": "transfer",
@@ -130,7 +131,8 @@ window.SITE_DATA = {
       "bundleId": "lightning.file.transfer",
       "iconUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/ff/ce/feffce08-b1f1-db35-89d1-b2477ba499b0/AppIcon-0-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
       "appStoreUrl": "https://apps.apple.com/cn/app/%E4%BA%92%E4%BC%A0-%E4%B8%80%E9%94%AE%E6%8D%A2%E6%9C%BA%E5%8A%A9%E6%89%8B/id1558457909?uo=4",
-      "order": 2
+      "order": 2,
+      "siteUrl": "huchuan/"
     },
     {
       "id": "zt",

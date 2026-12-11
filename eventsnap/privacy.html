@@ -5,23 +5,37 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <title>Privacy Policy · EventSnap</title>
 <style>
-:root { color-scheme: dark; --bg:#0b1020; --card:#121a2f; --text:#e8eefc; --muted:#9aa6c3; --line:#24304d; --accent:#818cf8; }
-*{box-sizing:border-box} body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
-main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+:root { color-scheme: dark; --bg:#0b1020; --card:#121a2f; --text:#e8eefc; --muted:#9aa6c3; --line:#24304d; --accent:#818cf8; --accent-soft:rgba(129,140,248,.16); }
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+main{max-width:840px;margin:0 auto;padding:24px 20px 64px}
 h1{font-size:28px;margin:0 0 8px} h2{font-size:18px;margin:28px 0 10px}
 p,li{color:var(--muted)} a{color:var(--accent)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
 .meta{font-size:13px;color:var(--muted)}
-nav{display:flex;gap:14px;flex-wrap:wrap;margin:0 0 24px;font-size:14px}
-.pending{border:1px dashed #f59e0b;color:#fbbf24;padding:10px 12px;border-radius:10px;font-size:14px}
+.top-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 28px;padding:6px;background:rgba(18,26,47,.85);border:1px solid var(--line);border-radius:999px;width:fit-content;max-width:100%}
+.top-tabs a{display:inline-flex;align-items:center;justify-content:center;padding:8px 16px;border-radius:999px;font-size:14px;font-weight:500;color:var(--muted);text-decoration:none;transition:background .15s,color .15s}
+.top-tabs a:hover{color:var(--text);background:rgba(255,255,255,.04)}
+.top-tabs a.is-current{color:#fff;background:var(--accent);box-shadow:0 6px 18px rgba(129,140,248,.28)}
+.app-hero{display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap}
+.app-icon{width:96px;height:96px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#0a0f1c;flex:0 0 auto}
+.app-icon img{width:100%;height:100%;display:block;object-fit:cover}
+.app-hero__body{flex:1 1 240px;min-width:0}
+.shot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px}
+.shot-grid img{width:100%;height:auto;display:block;border-radius:16px;border:1px solid var(--line);background:#0a0f1c}
+@media (max-width:640px){
+  .top-tabs{border-radius:16px}
+  .shot-grid{grid-template-columns:1fr;max-width:280px}
+}
+
 </style>
 </head>
 <body>
 <main>
-<nav>
-  <a href="index.html">Home</a>
-  <a href="privacy.html">Privacy Policy</a>
-  <a href="support.html">Support</a>
+<nav class="top-tabs" aria-label="EventSnap 页面">
+  <a href="index.html" class="">应用概览</a>
+  <a href="privacy.html" class="is-current" aria-current="page">隐私</a>
+  <a href="support.html" class="">支持</a>
 </nav>
 
 <h1>Privacy Policy</h1>

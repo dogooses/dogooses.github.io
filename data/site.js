@@ -1,20 +1,25 @@
+// 由 data/site.json 自动生成，请勿手改。修改后运行：python3 scripts/build_data.py
 window.SITE_DATA = {
   "_说明": "本文件是站点唯一需要维护的清单：studio 为工作室信息，apps 为应用列表。页面 index.html 通过同目录的 site.js 读取（site.js 由本文件自动生成，请勿手改 site.js）。",
   "schemaVersion": 1,
   "defaultLocale": "zh-Hans",
   "supportedLocales": [
-    "zh-Hans"
+    "zh-Hans",
+    "en"
   ],
-  "_多语言说明": "第一版只做 zh-Hans。后续按各应用在 App Store Connect 上支持的本地化语言扩展：在 supportedLocales 加入语言代码，并在 locales 下补对应语言的文案；缺失语言回退到 defaultLocale。",
+  "_多语言说明": "首页支持简体中文和英文切换，默认 zh-Hans。右上角下拉框切换语言，选择记在浏览器本地。文案按语言代码存放；缺少某种语言时回退到 defaultLocale。",
   "studio": {
     "name": {
-      "zh-Hans": "开发者"
+      "zh-Hans": "dogooses app team",
+      "en": "dogooses app team"
     },
     "slogan": {
-      "zh-Hans": "认真做好每一款应用"
+      "zh-Hans": "认真做好每一款应用",
+      "en": "Made with care, every app"
     },
     "intro": {
-      "zh-Hans": "这里是开发者主页的框架示例。工作室名称、口号和简介都在数据文件里，确认后替换即可。"
+      "zh-Hans": "我们做实用的应用，每一款都围绕用户切身需求来做。你可以在这里查看这些应用，以及它们的介绍和支持信息。",
+      "en": "We make practical apps, and each one is built around what users actually need. Here you can browse these apps, along with their introductions and support information."
     },
     "contactEmail": "dogooses@126.com",
     "_联系邮箱说明": "这一个邮箱同时是开发者邮箱、App Store Connect 账号邮箱、页面联系人邮箱和 GitHub 账号邮箱。须经用户确认后再填写；留空时页面显示占位文字。也可写在本地凭据 config/asc.credentials.json 的 accountEmail，同步时复制到这里。",
@@ -29,11 +34,6 @@ window.SITE_DATA = {
       "statApps": "款应用",
       "appsEyebrow": "我们的应用",
       "appsTitle": "应用一览",
-      "appsSubtitle": "点击卡片右上角可展开简介，或使用右侧按钮一键展开全部。",
-      "expandAll": "全部展开",
-      "collapseAll": "全部收起",
-      "showDetails": "展开简介",
-      "hideDetails": "收起简介",
       "cardCta": "查看详情",
       "exampleBadge": "示例",
       "beliefsEyebrow": "理念",
@@ -42,32 +42,60 @@ window.SITE_DATA = {
       "contactTitle": "有问题或建议？",
       "contactSubtitle": "欢迎通过邮件与我们联系。",
       "contactEmailPending": "联系邮箱待确认",
-      "footerNote": "框架示例页面"
+      "navBeliefs": "理念",
+      "langLabel": "语言",
+      "themeToggle": "切换深浅色"
+    },
+    "en": {
+      "navApps": "Apps",
+      "navBeliefs": "Beliefs",
+      "navContact": "Contact",
+      "heroCtaExplore": "Browse apps",
+      "heroCtaContact": "Contact us",
+      "statApps": "apps",
+      "appsEyebrow": "Our apps",
+      "appsTitle": "All apps",
+      "cardCta": "View details",
+      "exampleBadge": "Example",
+      "beliefsEyebrow": "Beliefs",
+      "beliefsTitle": "What we care about",
+      "contactEyebrow": "Contact us",
+      "contactTitle": "Questions or suggestions?",
+      "contactSubtitle": "Feel free to email us.",
+      "contactEmailPending": "Contact email pending",
+      "langLabel": "Language",
+      "themeToggle": "Toggle light and dark mode"
     }
   },
   "beliefs": [
     {
       "title": {
-        "zh-Hans": "专注体验"
+        "zh-Hans": "专注体验",
+        "en": "Focus on experience"
       },
       "desc": {
-        "zh-Hans": "理念占位文字，确认后替换。"
+        "zh-Hans": "把常用操作做顺手，打开就能完成要做的事。",
+        "en": "Make everyday actions smooth, so you can finish what you came to do."
       }
     },
     {
       "title": {
-        "zh-Hans": "简洁可靠"
+        "zh-Hans": "简洁可靠",
+        "en": "Simple and reliable"
       },
       "desc": {
-        "zh-Hans": "理念占位文字，确认后替换。"
+        "zh-Hans": "界面保持清楚，功能按实际用途来做，不堆多余步骤。",
+        "en": "Keep the interface clear, and build features around their actual purpose, without extra steps."
       }
     },
     {
       "title": {
-        "zh-Hans": "持续改进"
+        "zh-Hans": "持续改进",
+        "en": "Keep improving"
       },
       "desc": {
-        "zh-Hans": "理念占位文字，确认后替换。"
+        "zh-Hans": "根据使用中遇到的问题继续调整，让应用更好用。",
+        "en": "Keep adjusting based on problems found in use, so the apps become easier to use."
       }
     }
   ],
